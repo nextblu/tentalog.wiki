@@ -1,0 +1,1 @@
+Tentalog is a library meant to provide additional features to the already great working Python logging library. It introduces new logging handlers and the support of the YAML syntax to define your logging configuration.
